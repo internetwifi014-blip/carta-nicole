@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Carta para Nicole</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#000000,#240046,#5a189a);
+color:white;
+font-family:'Playfair Display',serif;
+}
+
+.caja{
+
+text-align:center;
+background:rgba(0,0,0,0.7);
+padding:50px;
+border-radius:20px;
+box-shadow:0 0 40px rgba(255,255,255,0.2);
+
+}
+
+h1{
+
+font-family:'Great Vibes',cursive;
+font-size:50px;
+margin-bottom:20px;
+
+}
+
+input{
+
+padding:10px;
+font-size:20px;
+border-radius:10px;
+border:none;
+
+}
+
+button{
+
+margin-top:15px;
+padding:10px 20px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:#9d4edd;
+color:white;
+
+}
+
+button:hover{
+
+background:#c77dff;
+
+}
+
+</style>
+
+<script>
+
+function verificar(){
+
+let pass=document.getElementById("clave").value;
+
+if(pass=="∞"){
+
+window.location="pagina1.html";
+
+}else{
+
+document.getElementById("mensaje").innerHTML="Contraseña incorrecta";
+
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="caja">
+
+<h1>Desbloquea la carta</h1>
+
+<p>Pista: ¿cuanto crees que te amo?</p>
+
+<input type="text" id="clave">
+
+<br>
+
+<button onclick="verificar()">Abrir</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+</body>
+
+</html>
